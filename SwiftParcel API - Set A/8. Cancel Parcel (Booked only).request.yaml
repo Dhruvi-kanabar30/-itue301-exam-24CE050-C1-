@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{baseUrl}}/parcels/{{parcelId}}/cancel"
+method: PATCH
+headers:
+  Authorization: Bearer {{customerToken}}
+order: 8000

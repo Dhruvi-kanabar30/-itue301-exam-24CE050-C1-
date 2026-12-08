@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{baseUrl}}/parcels/{{parcelId}}/status"
+method: PATCH
+headers:
+  Content-Type: application/json
+  Authorization: Bearer {{agentToken}}
+body:
+  type: text
+  content: |-
+    {
+      "status": "in-transit"
+    }
+order: 9000

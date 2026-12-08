@@ -1,0 +1,17 @@
+$kind: http-request
+url: "{{baseUrl}}/parcels"
+method: POST
+headers:
+  Content-Type: application/json
+  Authorization: Bearer {{customerToken}}
+body:
+  type: text
+  content: |-
+    {
+      "originHubId": "{{hubId}}",
+      "destinationCity": "Pune",
+      "weightKg": 2.5,
+      "serviceType": "express",
+      "charge": 1
+    }
+order: 6000

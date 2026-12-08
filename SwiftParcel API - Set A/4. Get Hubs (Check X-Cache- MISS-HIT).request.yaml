@@ -1,0 +1,5 @@
+$kind: http-request
+name: "4. Get Hubs (Check X-Cache: MISS/HIT)"
+url: "{{baseUrl}}/hubs"
+method: GET
+order: 4000

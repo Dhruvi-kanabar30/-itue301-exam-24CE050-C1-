@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{baseUrl}}/hubs/{{hubId}}"
+method: PATCH
+headers:
+  Content-Type: application/json
+  Authorization: Bearer {{agentToken}}
+body:
+  type: text
+  content: |-
+    {
+      "isOperational": true
+    }
+order: 5000

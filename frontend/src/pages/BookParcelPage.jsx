@@ -59,7 +59,7 @@ export default function BookParcelPage() {
     setSubmitting(true);
 
     try {
-      const res = await api.post(
+      const response = await api.post(
         '/parcels',
         {
           originHubId,
@@ -74,7 +74,9 @@ export default function BookParcelPage() {
         }
       );
 
-      setBookedTrackingId(res.data.data.trackingId);
+      console.log('POST response:', response);
+
+      setBookedTrackingId(response.data.data.trackingId);
       setDestinationCity('');
       setWeightKg('1');
       setServiceType('standard');
